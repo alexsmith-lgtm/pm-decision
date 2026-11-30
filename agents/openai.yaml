@@ -1,0 +1,12 @@
+interface:
+  display_name: product solution review
+  short_description: 评估需求价值与方案取舍，明确验证方法和复评条件。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
